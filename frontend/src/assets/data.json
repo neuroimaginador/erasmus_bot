@@ -1,0 +1,2100 @@
+[
+    {
+        "id": "8845cb9d",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Algoritmia y Complejidad",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51016"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to complexity and computability",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN090",
+                "role": "Principal"
+            },
+            {
+                "name": "Seminar on Artificial Intelligence 1",
+                "credits": 2.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL004",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "ef88f72d",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Aprendizaje Computacional",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51029"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Machine Learning with Python",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NPFL129",
+                "role": "Principal"
+            },
+            {
+                "name": "Neural Networks",
+                "credits": 1.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL002",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "0ac6bcd9",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Modelos de la Computación",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51036"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Neural Networks",
+                "credits": 6.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL002",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "9e7c5b67",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Optimización",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51499"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Optimisation Theory",
+                "credits": 6.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMSA413",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "62bd04c5",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Robótica",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51041"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Robotics",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL028",
+                "role": "Principal"
+            },
+            {
+                "name": "Neural Networks",
+                "credits": 1.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL002",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "f11fc494",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Aprendizaje Computacional",
+                "credits": 4.5,
+                "url": "https://www.uma.es/centers/subject/5157/53413"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Machine Learning with Python",
+                "credits": 4.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NPFL129",
+                "role": "Principal"
+            },
+            {
+                "name": "Machine Learning in Bioinformatics",
+                "credits": 4.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL107",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 3,
+        "year_summary": ""
+    },
+    {
+        "id": "a5b39500",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Biología de Sistemas",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5157/53308"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Machine Learning in Biology",
+                "credits": 3.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=MB170B15",
+                "role": "Principal"
+            },
+            {
+                "name": "Methods and applications in computational cell biology and biophysics",
+                "credits": 3.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=MC260P117",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "545e4670",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Cálculo",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5157/53009"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Mathematical Analysis II",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMAI055",
+                "role": "Principal"
+            },
+            {
+                "name": "Elements of AI+",
+                "credits": 1.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL130",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 3,
+        "year_summary": ""
+    },
+    {
+        "id": "f94a8a77",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Ingeniería Web",
+                "credits": 4.5,
+                "url": "https://www.uma.es/centers/subject/5157/53415"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Web Services",
+                "credits": 4.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI145",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "4ca5033a",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Microtecnología y Nanotecnología en Biomedicina",
+                "credits": 4.5,
+                "url": "https://www.uma.es/centers/subject/5157/53425"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Nanotechnology in Biology",
+                "credits": 3.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NBCM149",
+                "role": "Principal"
+            },
+            {
+                "name": "Programming and data processing in Python",
+                "credits": 1.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NOFY178",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "2aa91fc2",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Administración de Bases de Datos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55719"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Data Structures 1",
+                "credits": 6.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN066",
+                "role": "Principal"
+            },
+            {
+                "name": "Development of Database Applications",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NDBI026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 3,
+        "year_summary": ""
+    },
+    {
+        "id": "6c484e96",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Algoritmia y Complejidad",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55498"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Data Structures 1",
+                "credits": 6.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN066",
+                "role": "Principal"
+            },
+            {
+                "name": "Complexity",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN063",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "fa4f67c7",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Aprendizaje Computacional",
+                "credits": 6.0,
+                "url": "https://www.uma.es/search/?q=site%3Auma.es+Gu%C3%ADa+Docente+410+Ingenier%C3%ADa+Inform%C3%A1tica"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Neural Networks",
+                "credits": 8.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL002",
+                "role": "Principal"
+            },
+            {
+                "name": "Introduction to Machine Learning with Python",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NPFL129",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 6,
+        "year_summary": ""
+    },
+    {
+        "id": "7cbb6f98",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Lógica Computacional",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55497"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Neural Networks",
+                "credits": 8.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL002",
+                "role": "Principal"
+            },
+            {
+                "name": "Propositional and Predicate Logic",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL062",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "1e20c1bd",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Modelos de la Computación",
+                "credits": 6.0,
+                "url": "https://www.uma.es/search/?q=site%3Auma.es+Gu%C3%ADa+Docente+411+Ingenier%C3%ADa+Inform%C3%A1tica"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Neural Networks",
+                "credits": 8.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL002",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 6,
+        "year_summary": ""
+    },
+    {
+        "id": "e151b74a",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Procesadores de Lenguajes",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55515"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Compiler Principles",
+                "credits": 6.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI098",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "81afbc56",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Sistemas de Información para Internet",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55700"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Data Structures 1",
+                "credits": 6.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN066",
+                "role": "Principal"
+            },
+            {
+                "name": "Web Services",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI145",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "28d52bd2",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Sistemas Inteligentes II",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55699"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Data Structures 1",
+                "credits": 6.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN066",
+                "role": "Principal"
+            },
+            {
+                "name": "Introduction to Artificial Intelligence",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL120",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 3,
+        "year_summary": ""
+    },
+    {
+        "id": "05ff05fb",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Diseño y Explotación de Almacenes de Datos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/search/?q=site%3Auma.es+Gu%C3%ADa+Docente+422+Ingenier%C3%ADa+Inform%C3%A1tica"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Database Systems",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NDBI025",
+                "role": "Principal"
+            },
+            {
+                "name": "Algebra 1",
+                "credits": 1.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMAI062",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "370b138f",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Estructuras Algebraicas para la Computación",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55147"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Linear Algebra 1",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMAI057",
+                "role": "Principal"
+            },
+            {
+                "name": "Algebra 1",
+                "credits": 1.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMAI062",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "8e1ba1ab",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Genómica, Proteómica y Metabolómica",
+                "credits": 4.5,
+                "url": "https://www.uma.es/centers/subject/5157/53218"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Genomics - Approaches and Algorithms",
+                "credits": 4.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NDBI051",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "38e7b282",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Herramientas y Algoritmos en Bioinformática",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5157/53309"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Bioinformatics Algorithms",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN084",
+                "role": "Principal"
+            },
+            {
+                "name": "Elements of AI+",
+                "credits": 1.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL130",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "1e00fbbc",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Redes y Sistemas Distribuidos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5157/53164"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Advanced topics in distributed and component-databases",
+                "credits": 3.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI057",
+                "role": "Principal"
+            },
+            {
+                "name": "Introduction to Networking",
+                "credits": 3.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI141",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 3,
+        "year_summary": ""
+    },
+    {
+        "id": "8fb04df1",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Estructura de Datos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55683"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Algorithms and data structures",
+                "credits": 4.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FASU1%2F15?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Advanced programming in Python",
+                "credits": 2.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FPRR1b%2F15?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 3,
+        "year_summary": ""
+    },
+    {
+        "id": "1eb99b6f",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Biofísica Celular y Tisular",
+                "credits": 4.5,
+                "url": "https://www.uma.es/search/?q=site%3Auma.es+Gu%C3%ADa+Docente+830+Ingenier%C3%ADa+del+Software"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Biophysics",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=B81130",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "e99ee0fc",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Biomecánica I: Sólidos",
+                "credits": 4.5,
+                "url": "https://www.uma.es/search/?q=site%3Auma.es+Gu%C3%ADa+Docente+331+Ingenier%C3%ADa+del+Software"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Basics of Kinesiology",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=PABA652",
+                "role": "Principal"
+            },
+            {
+                "name": "Biomechanics",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=PABA045C",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "e0789444",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Biomecánica II: Fluidos",
+                "credits": 4.5,
+                "url": "https://www.uma.es/search/?q=site%3Auma.es+Gu%C3%ADa+Docente+332+Ingenier%C3%ADa+del+Software"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Basics of Kinesiology",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=PABA652",
+                "role": "Principal"
+            },
+            {
+                "name": "Biomechanics",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=PABA045C",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "1e7d6697",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Cálculo",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55359"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Mathematical Analysis II",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMAI055",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "6f6242ca",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Estructuras de Datos y Algoritmos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55141"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Algorithms",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NPRG062",
+                "role": "Principal"
+            },
+            {
+                "name": "Programming and data processing in Python",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NOFY178",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "f9bea92b",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Robótica Médica",
+                "credits": 4.5,
+                "url": "https://www.uma.es/centers/subject/5388/55635"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Robotics",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL028",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "f93bc028",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Administración de Bases de Datos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51015"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Software Engineering",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI041",
+                "role": "Principal"
+            },
+            {
+                "name": "Development of Database Applications",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NDBI026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "12135bb9",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Análisis Numérico",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51503"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Optimisation Theory",
+                "credits": 8.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMSA413",
+                "role": "Principal"
+            },
+            {
+                "name": "Numerical Solution of ODE",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMNV539",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "28783374",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Probabilidad",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51500"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Optimisation Theory",
+                "credits": 8.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMSA413",
+                "role": "Principal"
+            },
+            {
+                "name": "Probability and Statistics 1",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMAI059",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "b6d46a4f",
+        "destination": "Charles University (Praga)",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Sistemas de Información para Internet",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5310/51025"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Software Engineering",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI041",
+                "role": "Principal"
+            },
+            {
+                "name": "Web Services",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI145",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "96afe7f8",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Métodos Estadísticos para la Computación",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55148"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Probability and Statistics",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMAI059",
+                "role": "Principal"
+            },
+            {
+                "name": "Machine Learning",
+                "credits": 3.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL029",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "35cc4893",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Robótica",
+                "credits": 6.0,
+                "url": "https://www.uma.es/search/?q=site%3Auma.es+Gu%C3%ADa+Docente+412+Ingenier%C3%ADa+Inform%C3%A1tica"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Robotics",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL028",
+                "role": "Principal"
+            },
+            {
+                "name": "Application of Security Mechanisms",
+                "credits": 3.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NMIB010",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 4,
+        "year_summary": ""
+    },
+    {
+        "id": "2f88af3b",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Biofísica Celular y Tisular",
+                "credits": 4.5,
+                "url": "https://www.uma.es/centers/subject/5157/53417"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Biophysics",
+                "credits": 4.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=B81130",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "55d170ec",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Estructuras de Datos y Algoritmos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5157/53113"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Algorithms and Data Structures I",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN060",
+                "role": "Principal"
+            },
+            {
+                "name": "Introduction to Colour Science",
+                "credits": 1.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NPGR025",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "e8c39ffa",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Robótica Médica",
+                "credits": 4.5,
+                "url": "https://www.uma.es/centers/subject/5157/53420"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Robotics",
+                "credits": 4.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIL028",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 3,
+        "year_summary": ""
+    },
+    {
+        "id": "64cbdcfe",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Análisis y Diseño de Algoritmos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55682"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Computational Complexity",
+                "credits": 4.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FVYZ1%2F15?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Technologies of big data processing",
+                "credits": 2.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FTSD%2F19?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "045d2ff0",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Programación de Sistemas y Concurrencia",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55681"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Parallel and distributed systems",
+                "credits": 5.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FPDS1%2F21?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Linux basics",
+                "credits": 1.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FZLI%2F21?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "dd05db9e",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Redes y Sistemas Distribuidos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55155"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Computer network Internet",
+                "credits": 5.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FPSIN%2F15?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Linux basics",
+                "credits": 1.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FZLI%2F21?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "46ab9d62",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Seguridad de la Información",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55718"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Cryptographic systems and their applications",
+                "credits": 6.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FKRS%2F15?year=2025%2F2026",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "7ef4b582",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Teoría de Autómatas y Lenguajes Formales",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55149"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Automata and formal languages",
+                "credits": 4.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FAFJ1a%2F15?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Data analysis project I",
+                "credits": 2.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FPDA%2F19?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "82069f0e",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Análisis y Diseño de Algoritmos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55723"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Computational complexity",
+                "credits": 4.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FVYZ1%2F15?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Linux basics",
+                "credits": 1.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FZLI%2F21?year=2025%2F2026",
+                "role": "Complementaria"
+            },
+            {
+                "name": "Typographical systems",
+                "credits": 1.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FTYS1%2F15?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "5bff53cc",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Cálculo para la Computación",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55358"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Mathematics II for informaticians",
+                "credits": 6.0,
+                "url": "https://studijne-programy.upjs.sk/en/programme/EraPF?year=2025%2F2026",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "161533b3",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Estructura de Datos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55724"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Algorithms and data structures",
+                "credits": 4.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FASU1%2F15?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Advanced programming in Python",
+                "credits": 2.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FPRR1b%2F15?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "4977b863",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Estructuras Algebraicas para la Computación",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55139"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Mathematics I for informaticians",
+                "credits": 6.0,
+                "url": "https://studijne-programy.upjs.sk/en/programme/EraPF?year=2025%2F2026",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "40e71614",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Matemática Discreta",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55144"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Discrete mathematics for informaticians",
+                "credits": 4.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AMV%2FDSM3a%2F10?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "MATLAB and neurocognition",
+                "credits": 2.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FMTL%2F22?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "7910f5c1",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Métodos Estadísticos para la Computación",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55140"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Applied probability and statistics",
+                "credits": 5.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FAPS1%2F15?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Typographical systems",
+                "credits": 1.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FTYS1%2F15?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "a1f9c262",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Programación de Sistemas y Concurrencia",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55722"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Parallel and distributed systems",
+                "credits": 5.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FPDS1%2F21?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Linux basics",
+                "credits": 1.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FZLI%2F21?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "bf3f2002",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería del Software",
+        "year": "",
+        "uma": [
+            {
+                "name": "Seguridad en Servicios y Aplicaciones",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5388/55531"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Cryptographic systems and their applications",
+                "credits": 6.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FKRS%2F15?year=2025%2F2026",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "62fd03cd",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Ingeniería del Software",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5157/53163"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Formal foundations of Software Engineering",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NTIN043",
+                "role": "Principal"
+            },
+            {
+                "name": "Introduction to Color Science",
+                "credits": 1.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NPGR025",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 2,
+        "year_summary": ""
+    },
+    {
+        "id": "3216449a",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Sistemas Inteligentes",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5157/53165"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Artificial Intelligence I",
+                "credits": 4.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NAIX069",
+                "role": "Principal"
+            },
+            {
+                "name": "Introduction to Color Science",
+                "credits": 2.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NPGR025",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "d9396511",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Análisis y Diseño de los Sistemas de Información",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55499"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Proces modelling",
+                "credits": 5.0,
+                "url": "https://studijne-programy.upjs.sk/en/programme/EraPF?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "Software engineering",
+                "credits": 1.0,
+                "url": "https://studijne-programy.upjs.sk/en/course/%C3%9AINF%2FSWI1a%2F15?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "f1f110ed",
+        "destination": "Pavel Josef Safarik (Kosice)",
+        "degree": "Ingeniería Informática",
+        "year": "",
+        "uma": [
+            {
+                "name": "Introducción a los Sistemas de Información",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5389/55492"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Management of information systems",
+                "credits": 5.0,
+                "url": "https://studijne-programy.upjs.sk/en/programme/EraPF?year=2025%2F2026",
+                "role": "Principal"
+            },
+            {
+                "name": "ÚINF/ZLI/21",
+                "credits": 1.0,
+                "url": "https://studijne-programy.upjs.sk/en/programme/EraPF?year=2025%2F2026",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "e967d736",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Minería de Datos",
+                "credits": 4.5,
+                "url": "https://www.uma.es/centers/subject/5157/53222"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Data Mining",
+                "credits": 4.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NDBI023",
+                "role": "Principal"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "0f69bd9c",
+        "destination": "Charles University (Praga)",
+        "degree": "Ingeniería de la Salud",
+        "year": "",
+        "uma": [
+            {
+                "name": "Técnicas y Modelos Algorítmicos",
+                "credits": 6.0,
+                "url": "https://www.uma.es/centers/subject/5157/53226"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Algorithms, databases and tools in bioinformatics",
+                "credits": 5.0,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NDBI044",
+                "role": "Principal"
+            },
+            {
+                "name": "Genomics - Approaches and Algorithms",
+                "credits": 0.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NDBI051",
+                "role": "Complementaria"
+            },
+            {
+                "name": "Introduction to Machine Learning with Python",
+                "credits": 0.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NPFL129",
+                "role": "Complementaria"
+            },
+            {
+                "name": "Web Services",
+                "credits": 0.5,
+                "url": "https://is.cuni.cz/studium/predmety/index.php?do=predmet&kod=NSWI145",
+                "role": "Complementaria"
+            }
+        ],
+        "years": [
+            "Histórico"
+        ],
+        "count": 1,
+        "year_summary": ""
+    },
+    {
+        "id": "bolsa-doble-grado-matemáticas-e-informática",
+        "destination": "Múltiples",
+        "degree": "Doble Grado Matemáticas e Informática",
+        "year": "Consolidado",
+        "is_bolsa": true,
+        "uma": [
+            {
+                "name": "Bolsa de Optatividad (Resumen)",
+                "credits": "Varía"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Introduction to Software Engineering",
+                "role": "Opcional"
+            },
+            {
+                "name": "Optimisation Theory",
+                "role": "Opcional"
+            }
+        ],
+        "years": [
+            "Consolidado"
+        ],
+        "count": 1,
+        "year_summary": "Consolidado"
+    },
+    {
+        "id": "bolsa-ingeniería-de-la-salud",
+        "destination": "Múltiples",
+        "degree": "Ingeniería de la Salud",
+        "year": "Consolidado",
+        "is_bolsa": true,
+        "uma": [
+            {
+                "name": "Bolsa de Optatividad (Resumen)",
+                "credits": "Varía"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Application of Security Mechanisms",
+                "role": "Opcional"
+            },
+            {
+                "name": "Architectures of software systems",
+                "role": "Opcional"
+            },
+            {
+                "name": "Biophysics",
+                "role": "Opcional"
+            },
+            {
+                "name": "Biophysics (0,5 de 5)",
+                "role": "Opcional"
+            },
+            {
+                "name": "Data Mining",
+                "role": "Opcional"
+            },
+            {
+                "name": "Elements of AI+",
+                "role": "Opcional"
+            },
+            {
+                "name": "Genomics - Approaches and Algorithms",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Colour Science",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Machine Learning with Python",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Robotics",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Robotics (0,5 de 5)",
+                "role": "Opcional"
+            },
+            {
+                "name": "Machine Learning",
+                "role": "Opcional"
+            },
+            {
+                "name": "Machine Learning in Bioinformatics",
+                "role": "Opcional"
+            },
+            {
+                "name": "Programming and data processing in Python",
+                "role": "Opcional"
+            },
+            {
+                "name": "Python: solving mathematical and physico-chemical problems",
+                "role": "Opcional"
+            },
+            {
+                "name": "Seminar on Mobile Robotics",
+                "role": "Opcional"
+            },
+            {
+                "name": "The C Programming Language",
+                "role": "Opcional"
+            },
+            {
+                "name": "Web Services",
+                "role": "Opcional"
+            }
+        ],
+        "years": [
+            "Consolidado"
+        ],
+        "count": 1,
+        "year_summary": "Consolidado"
+    },
+    {
+        "id": "bolsa-ingeniería-informática",
+        "destination": "Múltiples",
+        "degree": "Ingeniería Informática",
+        "year": "Consolidado",
+        "is_bolsa": true,
+        "uma": [
+            {
+                "name": "Bolsa de Optatividad (Resumen)",
+                "credits": "Varía"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Advanced 3D grafics for film and games",
+                "role": "Opcional"
+            },
+            {
+                "name": "Algebra 1",
+                "role": "Opcional"
+            },
+            {
+                "name": "Application of Security Mechanisms",
+                "role": "Opcional"
+            },
+            {
+                "name": "Artificial Intelligence I",
+                "role": "Opcional"
+            },
+            {
+                "name": "Artificial lntelligence and Cognitive Science",
+                "role": "Opcional"
+            },
+            {
+                "name": "Case studies in data mining",
+                "role": "Opcional"
+            },
+            {
+                "name": "Classical and quantum computations",
+                "role": "Opcional"
+            },
+            {
+                "name": "Computer network Internet",
+                "role": "Opcional"
+            },
+            {
+                "name": "Computers and Cognitive Science 2",
+                "role": "Opcional"
+            },
+            {
+                "name": "Computers and Cognitive Sciences 1",
+                "role": "Opcional"
+            },
+            {
+                "name": "Computers and Congnitive Science 1",
+                "role": "Opcional"
+            },
+            {
+                "name": "Data Structures 1",
+                "role": "Opcional"
+            },
+            {
+                "name": "Data analysis project I",
+                "role": "Opcional"
+            },
+            {
+                "name": "Elements of AI+",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Colour Science",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Computer Graphics",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Machine Learning with Python",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Software Engineering",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to cognitive and neural sciences",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to computer graphics",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to neural network",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to neural networks",
+                "role": "Opcional"
+            },
+            {
+                "name": "Logical aspects of databases",
+                "role": "Opcional"
+            },
+            {
+                "name": "Machine Learning",
+                "role": "Opcional"
+            },
+            {
+                "name": "Modern Database System",
+                "role": "Opcional"
+            },
+            {
+                "name": "Modern Database Systems",
+                "role": "Opcional"
+            },
+            {
+                "name": "Neural Networks",
+                "role": "Opcional"
+            },
+            {
+                "name": "Programming environments in school II",
+                "role": "Opcional"
+            },
+            {
+                "name": "Programming in java language",
+                "role": "Opcional"
+            },
+            {
+                "name": "Project II",
+                "role": "Opcional"
+            },
+            {
+                "name": "Seminar on Mobile Robotics",
+                "role": "Opcional"
+            },
+            {
+                "name": "Software System Architecture",
+                "role": "Opcional"
+            },
+            {
+                "name": "Software System Architectures",
+                "role": "Opcional"
+            },
+            {
+                "name": "Software engineering",
+                "role": "Opcional"
+            },
+            {
+                "name": "Technologies of big data processing",
+                "role": "Opcional"
+            },
+            {
+                "name": "The C Programming Language",
+                "role": "Opcional"
+            },
+            {
+                "name": "Typographical systems",
+                "role": "Opcional"
+            }
+        ],
+        "years": [
+            "Consolidado"
+        ],
+        "count": 1,
+        "year_summary": "Consolidado"
+    },
+    {
+        "id": "bolsa-ingeniería-del-software",
+        "destination": "Múltiples",
+        "degree": "Ingeniería del Software",
+        "year": "Consolidado",
+        "is_bolsa": true,
+        "uma": [
+            {
+                "name": "Bolsa de Optatividad (Resumen)",
+                "credits": "Varía"
+            }
+        ],
+        "destination_subjects": [
+            {
+                "name": "Human Biomechanics",
+                "role": "Opcional"
+            },
+            {
+                "name": "Introduction to Colour Science",
+                "role": "Opcional"
+            },
+            {
+                "name": "MATLAB and neurocognition",
+                "role": "Opcional"
+            }
+        ],
+        "years": [
+            "Consolidado"
+        ],
+        "count": 1,
+        "year_summary": "Consolidado"
+    }
+]
