@@ -1,0 +1,22 @@
+# === DATOS DE ENTRADA (PRIVADOS) ===
+input_data/
+json_data/
+kosice_urls/
+
+# === ENTORNO PYTHON ===
+.venv/
+__pycache__/
+*.pyc
+
+# === MAPEOS GENERADOS (regenerables) ===
+uma_links_master.json
+upjs_links_master.json
+
+# === NODE / VITE ===
+frontend/node_modules/
+frontend/dist/
+
+# === SISTEMA ===
+.DS_Store
+*.swp
+*.swo
